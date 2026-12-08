@@ -1,0 +1,66 @@
+# ---- Raw and downloaded data (not redistributed; see README for sources) ----
+# GEO series (counts, RAW tars, series matrices, Seurat objects, 10x whitelists, clinical tables)
+GSE165816_data/
+GSE134431_data/
+**/GSE*_RAW.tar
+**/*series_matrix*.txt.gz
+*.rds
+*.RData
+*.rda
+tenx_whitelists/
+*.xlsx
+
+# STRING flat-file downloads (v12.0 and v12.5; up to 79 MB per file)
+string_v12/
+string_v12.5_files/
+9606.protein.*.txt.gz
+
+# TWMR inputs, reference panel and runs (eQTLGen, T2D GWAS, 1000 Genomes, per-gene models)
+data/
+ref/
+runs/
+cojo/
+*.bed
+*.bim
+*.fam
+*.ld
+*.matrix
+*.n
+*.sqlite
+
+# Unpublished proteomics: CM protein lists
+cm_symbols.txt
+cm_genes.txt
+cm4350_string_ids.tsv
+
+# ---- Outputs (only the small tables in results/ are tracked) ----
+*.pdf
+*.png
+*.svg
+arg1_capture_check_*/
+keratinocyte_scores_per_cell.csv
+run_info.txt
+Rplots.pdf
+*.log
+
+# Generated tables everywhere except results/ and the hand-made cluster labels
+*.csv
+*.tsv
+!results/*.csv
+!results/*.tsv
+!transcriptomics/GSE165816/GSE165816_footskin_cluster_labels_PROPOSED.csv
+!transcriptomics/GSE165816/GSE165816_footskin_cluster_labels_FINAL.csv
+!twmr/inputs/manual_symbol_map.tsv
+
+# ---- Large files in general, credentials, OS / editor clutter ----
+*.gz
+*.tar
+*.zip
+.env
+*.pem
+*.key
+credentials*
+.Rhistory
+.Rproj.user/
+.DS_Store
+__pycache__/

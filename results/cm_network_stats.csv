@@ -1,0 +1,15 @@
+step,metric,value,note
+1_mapping,cm_symbols_input,4542,unique non-empty symbols in cm_symbols.txt
+1_mapping,symbols_mapped,4509,T1 preferred_name / T2 official-symbol alias / T3 other alias
+1_mapping,symbols_unmapped,33,"no STRING v12.5 alias matches the symbol, or the only match is a name collision (HLA-H)"
+1_mapping,symbols_with_multiple_candidate_proteins_resolved,1,">1 protein in the deciding tier; resolved to the protein named by most alias sources, then longest protein, then lowest ID (288 symbols had >1 candidate across all alias tiers)"
+1_mapping,symbols_sharing_a_protein_with_another_symbol,4,these symbols collapse into one node per protein
+1_mapping,unique_proteins_mapped,4507,nodes before link filtering (background for enrichment)
+1_mapping,symbols_mapped_via_synonym_alias_only,19,matched only through a synonym / previous symbol
+2_filtering,links_combined_score_ge_0.7_between_mapped_proteins,62928,"undirected, deduplicated"
+2_filtering,standalone_proteins_removed,221,mapped proteins with no link at combined score >= 0.7
+3_network,proteins,4286,after removing standalone proteins
+3_network,links,62928,combined score >= 0.7
+3_network,connected_groups,13,connected components
+3_network,largest_group_size,4257,proteins in the largest component
+3_network,mean_links_per_protein,29.36,2 x links / proteins

@@ -1,0 +1,3 @@
+symbol	ensembl_gene_id	approved_symbol	uniprot	reason
+Mgu	ENSG00000188690	UROS	P10746	Gene name given in the protein search database; the protein is uroporphyrinogen-III synthase (HEM4_HUMAN), the product of UROS
+OCC1	ENSG00000235162	C12orf75	Q8TAD7	OCC1 is an HGNC alias of both C12orf75 and FSTL1; the protein is OCC1_HUMAN (overexpressed in colon carcinoma 1 protein), the product of C12orf75
