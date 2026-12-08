@@ -1,7 +1,7 @@
 # proteome-genetic-prioritization
 
 Code for prioritizing proteins detected in a conditioned-medium (CM) proteome using human genetics, then following up the
-prioritized genes in public skin and diabetic-foot-ulcer transcriptomes and in the STRING interaction network.
+prioritized genes in public skin and diabetic-foot-ulcer transcriptomes and in the STRING interaction network. Note: Code was generated with the assistance of Claude Code (Opus 5.5, Anthropic). 
 
 The analyses, in order:
 
