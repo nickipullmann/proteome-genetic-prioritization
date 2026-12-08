@@ -101,4 +101,4 @@ PLINK v1.90b7.2, GCTA v1.95.3 (both on the PATH as `plink` and `gcta`), R v4.4.3
 
 Known-answer simulations (model building, estimator, calibrated heterogeneity test); re-derivation of the model files from the raw
 inputs with separate code (`audit_v3_checks.py`, all checks passed on 331 models); agreement with the MendelianRandomization package
-for all significant genes; sensitivity analysis. The scripts for these checks are kept in the validation folder.
+for all significant genes; sensitivity analysis. The scripts for these checks are not included here and are available on request.
